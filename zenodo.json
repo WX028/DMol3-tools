@@ -1,5 +1,5 @@
 {
-    "title": "AtomGrid Toolkit: A Post-Processing Tool for 3D Volumetric Grid Data in Computational Chemistry",
+    "title": "DMol3 Tools - AtomGrid Toolkit: A Post-Processing Tool for 3D Volumetric Grid Data in Computational Chemistry",
     "description": "A Python tool for processing, analyzing, and converting 3D volumetric grid data between DMol3 .grd, VASP CHGCAR, and Gaussian .cube formats.",
     "creators": [
         {
