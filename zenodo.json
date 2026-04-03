@@ -1,0 +1,23 @@
+{
+    "title": "AtomGrid Toolkit: A Post-Processing Tool for 3D Volumetric Grid Data in Computational Chemistry",
+    "description": "A Python tool for processing, analyzing, and converting 3D volumetric grid data between DMol3 .grd, VASP CHGCAR, and Gaussian .cube formats.",
+    "creators": [
+        {
+            "name": "Wang, X.",
+            "affiliation": ""
+        },
+    ],
+    "license": "MIT",
+    "keywords": [
+        "computational chemistry",
+        "DMol3",
+        "VASP",
+        "Gaussian",
+        "charge density",
+        "format conversion",
+        "volumetric data"
+    ],
+    "upload_type": "software",
+    "language": "eng",
+    "access_right": "open"
+}

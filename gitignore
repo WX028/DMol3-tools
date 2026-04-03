@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.dat
+*.grd
+*.cube
+CHGCAR*
+.DS_Store
